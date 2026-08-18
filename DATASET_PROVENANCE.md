@@ -3,7 +3,7 @@
 Generated: 2026-08-18T04:50:24.720927+00:00
 Target period: 1995-01-01 through 2024-12-31 (multi-product-target)
 Target rolling period; authoritative per-product periods below take precedence where source coverage is shorter
-Generator commit: `486ffba6b55d70daa437ce357b86a32f93ab6429`
+Generator commit: `96893498d49acf2af48e3de603f34dd4010c2b36`
 
 ## Products
 
